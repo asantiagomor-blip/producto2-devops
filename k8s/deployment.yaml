@@ -7,14 +7,14 @@ spec:
   selector:
     matchLabels:
       app: producto2-devops
-    templates:
-      metadata:
-        labels:
+  template:
+    metadata:
+      labels:
           app: producto2-devops
-      spec:
-        containers:
-          - name: producto2-devops
-            image: producto2-devops:1.0
-            imagePullPolicy: Never
-            ports:
-              - containerPort: 8080
+    spec:
+      containers:
+        - name: producto2-devops
+          image: producto2-devops:1.0
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080
