@@ -1,0 +1,13 @@
+apiVersion: v1kind
+kind: Service
+metadata:
+  name: producto2-devops
+spec:
+  type: Nodeport
+  selector:
+    app: producto2-devops
+  ports:
+    - protocol: TCP
+      port: 8080
+      targetPort: 8080
+      nodePort: 3080

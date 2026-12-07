@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: producto2-devops
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: producto2-devops
+    templates:
+      metadata:
+        labels:
+          app: producto2-devops
+      spec:
+        containers:
+          - name: producto2-devops
+            image: producto2-devops:1.0
+            imagePullPolicy: Never
+            ports:
+              - containerPort: 8080
